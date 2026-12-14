@@ -1,0 +1,6 @@
+{
+  "name": "Aankhein aur Alfaaz",
+  "description": "An interactive poetic love story game woven around the shayari of Mirza Ghalib, Ahmad Faraz, Parveen Shakir, and Jaun Elia, featuring hand-drawn art, Urdu typography, expressive eyes, and haunting Hindi ghazal music.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
